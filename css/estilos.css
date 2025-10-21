@@ -1,0 +1,129 @@
+#video-fondo{
+position: fixed;
+top: 0;
+left: 0;
+width: 100vw;
+height: 100vh;
+object-fit: cover;
+z-index: -1;
+pointer-events: none;
+    
+}
+
+
+.menu-principal {
+    background-color: #111111;
+    padding: 15px;
+}
+
+.menu-principal ul {
+    list-style: none;
+    margin: 0%;
+    padding: 0%;
+}
+
+.menu-principal li {
+    display: inline;
+}
+
+.menu-principal a {
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+.menu-principal a:hover {
+    background-color: #555;
+}
+
+h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+main{
+    height: 60vh;
+}
+
+footer{
+    background-color: black;
+    height: 60px;
+
+
+
+}
+.contenedor{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+
+.contenedor a {
+    font-size: 20px;
+    transition: all ease 300ms;
+}
+
+
+.instagram{
+    color: rgb(243, 242, 242);
+}
+
+.tiktok{
+    color: rgb(255, 255, 255);
+}
+
+.whatsapp{
+    color: rgb(255, 255, 255);
+}
+
+.discord{
+    color: rgb(255, 255, 255);
+}
+
+.contenedor a:hover{
+    transform: scale(1.4);
+}
+.fa-solid {
+    text-align: center;
+    margin-top: 20px;
+
+}
+footer {
+    background-color: #111; /* Puedes cambiar el color de fondo */
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.footer-contenido {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.redes-sociales a {
+    color: white;
+    margin: 0 10px;
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.redes-sociales a:hover {
+    color: #f39c12; /* Cambia de color al pasar el cursor */
+}
+
+.info-contacto p {
+    margin: 5px 0;
+}
+
+.info-contacto a {
+    color: white;
+    text-decoration: none;
+}
+
+.info-contacto a:hover {
+    text-decoration: underline;
+}
+
+
